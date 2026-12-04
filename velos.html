@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex, nofollow">
+<title>Velos Designwerks | Preview on your car (xix3D demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d71920;--ink:#111;--mut:#6b6b6b}
+*{box-sizing:border-box}body{margin:0;font-family:Rajdhani,Roboto,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}
+.top{background:#222;color:#bbb;font:600 11px Roboto,Arial;letter-spacing:.06em;height:34px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;text-transform:uppercase}
+.bar{display:flex;align-items:stretch;height:64px;background:#fff}
+.logo{display:flex;align-items:center;gap:10px;padding:0 30px;font-weight:700;font-size:22px;letter-spacing:.14em;white-space:nowrap}
+.logo i{display:block;width:30px;height:26px;background:var(--red);clip-path:polygon(0 0,100% 0,60% 100%)}
+.logo small{display:block;color:var(--red);font-size:9px;letter-spacing:.42em;margin-top:-3px}
+.nav{flex:1;background:#0b0b0b;clip-path:polygon(24px 0,100% 0,100% 100%,0 100%);margin-left:-10px;display:flex;align-items:center;gap:44px;padding:0 60px 0 70px;color:#fff;font:700 13px Rajdhani;letter-spacing:.12em}
+.quote{background:var(--red);color:#fff;display:flex;align-items:center;padding:0 38px 0 56px;font:700 15px Rajdhani;letter-spacing:.08em;clip-path:polygon(24px 0,100% 0,100% 100%,0 100%);margin-left:-24px;white-space:nowrap}
+.hero{position:relative;background:#f4f4f5;overflow:hidden;min-height:560px;display:grid;grid-template-columns:1.25fr 1fr;align-items:center}
+.hero::after{content:"";position:absolute;right:0;top:0;width:34%;height:100%;background:#0b0b0b;clip-path:polygon(60% 0,100% 0,100% 100%,0 100%);z-index:0}
+.stage{display:grid;place-items:center;padding:30px}
+.stage img{width:100%;max-width:640px;height:auto;mix-blend-mode:multiply}
+.arr{position:absolute;top:50%;z-index:2;border:0;background:none;color:var(--red);font:700 38px Rajdhani;cursor:pointer;padding:10px}
+.arr.l{left:14px}
+.card{position:relative;z-index:2;background:#fff;box-shadow:0 8px 40px rgba(0,0,0,.25);padding:34px 38px 38px;margin-right:60px;min-width:300px}
+.card .vh{color:var(--red);font:700 13px Rajdhani;letter-spacing:.18em;text-align:right}
+.card h1{font:500 56px Rajdhani;letter-spacing:.04em;margin:14px 0 6px;text-transform:uppercase}
+.card h2{font:500 20px Rajdhani;letter-spacing:.14em;color:var(--red);margin:0 0 20px;text-transform:uppercase}
+.card hr{border:0;border-top:2px solid var(--red);width:70px;margin:0 0 26px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.pbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 20px;border:2px solid #111;background:#fff;color:#111;font:700 12px Roboto,Arial;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.pbtn,.velos-avacar-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 33px;border:2px solid #111;border-radius:0;background:#fff;color:#111;font:700 15px Montserrat,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;box-shadow:none}
+.velos-avacar-btn svg{width:18px;height:18px;flex:none}
+.pbtn.q{border-color:var(--red);color:var(--red);font:700 16px Rajdhani,sans-serif;letter-spacing:.08em;padding:0 26px;gap:8px}
+.pbtn.q svg{width:14px;height:14px}
+.tile .velos-avacar-btn,.tile .pbtn{padding:0 10px;font-size:11.5px;letter-spacing:.07em;white-space:nowrap;width:100%;gap:6px}
+.dots{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:8px;z-index:2}
+.dots b{width:7px;height:7px;border-radius:50%;background:#bbb;cursor:pointer}.dots b.on{background:var(--red)}
+.band{background:var(--red);color:#fff;text-align:center;padding:42px 20px}
+.band h3{font:500 30px Rajdhani;letter-spacing:.1em;margin:0 0 8px;text-transform:uppercase}.band p{margin:0;font:400 13px Roboto}
+.grid{max-width:1200px;margin:0 auto;padding:60px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.tile .im{background:#f4f4f5;aspect-ratio:1/1;display:grid;place-items:center}
+.tile img{width:92%;mix-blend-mode:multiply}
+.tile h4{font:600 20px Rajdhani;letter-spacing:.06em;margin:14px 0 2px}.tile p{margin:0 0 14px;font:400 11px Roboto;letter-spacing:.12em;color:var(--mut);text-transform:uppercase}
+.tile hr{border:0;border-top:1px solid var(--red);width:30px;margin:0 0 14px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#111;color:#fff;padding:12px 18px;font:500 13px Roboto;display:none;z-index:50}
+footer{background:#111;color:#999;padding:30px;text-align:center;font:400 12px Roboto}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.hero::after{display:none}.card{margin:0 16px 56px}.grid{grid-template-columns:repeat(2,1fr)}.nav{display:none}.quote{display:none}.bar{height:56px}.top span:last-child{display:none}.card h1{font-size:44px}.arr#next{display:none}}
+</style></head><body>
+<div class="top"><span>Call: 786-401-6520</span><span>Find a dealer</span></div>
+<div class="bar"><a class="logo" href="#"><i></i><span>VELOS<small>DESIGNWERKS</small></span></a><div class="nav"><span>WHEELS</span><span>GALLERY</span><span>TUNING</span><span>MERCH</span><span>DEALERS</span><span>CONTACT</span></div><a class="quote">REQUEST A QUOTE</a></div>
+<div class="hero">
+ <button class="arr l" id="prev">&#8249;</button>
+ <div class="stage"><img id="himg" alt="Velos wheel"></div>
+ <div class="card"><div class="vh">VELOS FORGED</div><h1 id="hcode"></h1><h2 id="hstyle"></h2><hr>
+  <div class="ctas"><a class="pbtn q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path d="M8 3l9 9-9 9"/></svg>REQUEST A QUOTE</a><span id="hbtn"></span></div></div>
+ <button class="arr" id="next" style="left:calc(55% - 50px)">&#8250;</button>
+ <div class="dots" id="dots"></div>
+</div>
+<div class="band"><h3>Wheel collection</h3><p>Forged, concave profile wheels. Pick one and preview it on your own car.</p></div>
+<div class="grid" id="grid"></div>
+<footer>Velos Designwerks demo page built by xix3D. Staging only. Not the live Velos site.</footer>
+<div class="toast" id="toast"></div>
+<script src="velos_wheels.js?v=6"></script><script src="tokens.js?v=6"></script>
+<script>
+(function(){
+ var W=window.VELOS_WHEELS,T=window.VELOS_TOKENS||{},cur=0,$=function(i){return document.getElementById(i)};
+ function btn(w){
+  var inner='<svg class="velos-avacar-sparkle" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.4 7.6L22 10l-7.6 2.4L12 20l-2.4-7.6L2 10l7.6-2.4L12 0z"></path><path d="M19 14l1 3.2 3 1-3 1L19 22.4l-1-3.2-3-1 3-1L19 14z" opacity=".7"></path></svg><span class="velos-avacar-label">PREVIEW ON YOUR CAR</span>';
+  if(T[w.id]){return '<button class="avacar-preview velos-avacar-btn" data-jwt="'+T[w.id]+'" data-brand="Velos Designwerks" data-text="PREVIEW ON YOUR CAR" data-size="standard" data-button-theme="light" data-styled="false" type="button">'+inner+'</button>'}
+  return '<button class="pbtn" data-wait="1">'+inner+'</button>'}
+ function draw(){var w=W[cur];$('himg').src=w.img;$('hcode').textContent=w.code;$('hstyle').textContent=w.style;
+  $('dots').innerHTML=W.map(function(x,i){return '<b class="'+(i==cur?'on':'')+'" data-d="'+i+'"></b>'}).join('');$('hbtn').innerHTML=btn(w)}
+ $('grid').innerHTML=W.map(function(w){return '<div class="tile"><div class="im"><img src="'+w.img+'" alt="'+w.code+'"></div><h4>'+w.code+'</h4><p>'+w.style+'</p><hr>'+btn(w)+'</div>'}).join('');
+ draw();
+ $('prev').onclick=function(){cur=(cur+W.length-1)%W.length;draw()};$('next').onclick=function(){cur=(cur+1)%W.length;draw()};
+ document.addEventListener('click',function(e){var d=e.target.closest('[data-d]');if(d){cur=+d.dataset.d;draw()}
+  var b=e.target.closest('[data-wait]');if(b){var t=$('toast');t.textContent='Demo: this wheel is waiting for its Velos token.';t.style.display='block';setTimeout(function(){t.style.display='none'},2500)}});
+})();
+</script><script src="widget_velos.js?v=12"></script></body></html>
